@@ -146,6 +146,8 @@ main { min-height: calc(100vh - 154px); }
 .simple-page { padding-bottom: 30px; }
 .simple-page .page-heading { margin-bottom: 32px; }
 .simple-page .post-list { margin-bottom: 50px; }
+.taxonomy-page .post-list, .taxonomy-page .tag-post-list { margin-bottom: 0; }
+.taxonomy-page .pagination { margin: 32px 0 0; }
 .archive-year { margin-bottom: 42px; }
 .archive-year h2 { margin: 0; color: var(--accent); font-size: 17px; }
 .archive-year .post-list { margin-top: 16px; margin-bottom: 0; }
@@ -186,7 +188,7 @@ main { min-height: calc(100vh - 154px); }
   color: var(--muted);
   font-size: 13px !important;
 }
-.back-link { margin: 0 0 60px; font-size: 14px; }
+.back-link { margin: 40px 0 60px; font-size: 14px; }
 .back-link a { color: var(--link); text-decoration: none; }
 
 .article-heading { margin-bottom: 46px; }
@@ -198,8 +200,8 @@ main { min-height: calc(100vh - 154px); }
   border-top: 1px solid var(--line);
   font-size: 14px;
 }
-.article-footer > a { color: var(--link); text-decoration: none; }
-.article-tags { margin: 0 0 24px; color: var(--muted); }
+.article-footer .back-link { margin-bottom: 0; }
+.article-tags { margin: 0; color: var(--muted); }
 .article-tags > span { display: block; margin-bottom: 11px; }
 .article-tags .tag-cloud { margin: 0; }
 .article-tags .tag-chip { font-size: 14px; }

@@ -10,7 +10,6 @@ tags:
 - picoCTF 2026
 - Heap
 - Write Primitive
-- Hard
 title: Pizza Router
 description: Pizza Router was a Hard Binary Exploitation challenge from picoCTF 2026. It has around 500 user solves as of writing this.
 ---

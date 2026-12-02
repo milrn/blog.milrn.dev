@@ -11,7 +11,6 @@ tags:
 - Cookies
 - Base64
 - Inspect Element
-- Easy
 title: Cookie Monster Secret Recipe
 description: Cookie Monster Secret Recipe was an Easy Web Exploitation challenge from picoCTF 2025. It has almost 30,000 user solves as of writing this.
 ---

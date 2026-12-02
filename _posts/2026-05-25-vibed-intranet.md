@@ -11,7 +11,6 @@ tags:
 - GraphQL
 - XPath Injection
 - Log Poisoning
-- Hard
 title: Vibed Intranet
 description: Vibed Intranet was a Hard Web Exploitation challenge from TJCTF 2026. This is the author solution for parts one and two.
 ---

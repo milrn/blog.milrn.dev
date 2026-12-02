@@ -11,7 +11,6 @@ tags:
 - PLT
 - Write Primitive
 - Shellcode
-- Hard
 title: FrostByte
 description: FrostByte was a Hard Binary Exploitation challenge from Advent of CTF 2025 (CyberStudents). It was the day 16 challenge.
 ---

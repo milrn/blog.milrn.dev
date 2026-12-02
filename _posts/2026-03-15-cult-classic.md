@@ -9,7 +9,6 @@ media_subpath: /assets/posts/2026-03-15-cult-classic
 tags:
 - BKCTF 2026
 - Shellcode
-- Easy
 title: cult classic
 description: Cult classic was an Easy Binary Exploitation challenge from BKCTF 2026. It was the second most solved Binary Exploitation challenge.
 ---

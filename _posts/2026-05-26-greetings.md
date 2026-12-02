@@ -10,7 +10,6 @@ tags:
 - TJCTF 2026
 - Buffer Overflow
 - Shellcode
-- Easy
 title: greetings
 description: greetings was a Easy Binary Exploitation challenge from TJCTF 2026. This is the author solution for the challenge.
 ---
