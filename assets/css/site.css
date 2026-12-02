@@ -48,6 +48,13 @@ a:hover { color: var(--link); }
   font-weight: 750;
   letter-spacing: -.055em;
 }
+.site-view-tracker {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
 .site-header nav { display: flex; gap: 26px; }
 .site-header nav a {
   color: var(--muted);

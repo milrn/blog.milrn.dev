@@ -29,6 +29,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header container">
       <a class="site-title" href="{{ '/' | relative_url }}">milrn<span>.</span></a>
+      <img class="site-view-tracker" src="https://hits.sh/ctf.milrn.dev/hits.svg?label=views" alt="" aria-hidden="true" width="1" height="1">
       <nav aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}" {% if page.url == '/' or paginator %}aria-current="page"{% endif %}>Posts</a>
         <a href="{{ '/categories/' | relative_url }}" {% if page.url contains '/categories/' %}aria-current="page"{% endif %}>Categories</a>
